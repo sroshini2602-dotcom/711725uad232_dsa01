@@ -145,7 +145,7 @@
     {
       "module_id": "m5-recursion-trees-grids",
       "title": "Recursion, trees and grid search",
-      "best_percent": 85,
+      "best_percent": 100,
       "needed_percent": 60,
       "passed": true
     },
